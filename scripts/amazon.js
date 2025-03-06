@@ -1,3 +1,5 @@
+import {cart} from '../data/cart.js';
+
 //save data
 // const products=[
 //   {
